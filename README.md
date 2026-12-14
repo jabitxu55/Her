@@ -23,12 +23,12 @@
 
 ## 1. Descarga
 
-1. Entra en la página de versiones: **[Releases](https://github.com/TU_USUARIO/TU_REPOSITORIO/releases/latest)**.
+1. Entra en la página de versiones: **[Releases](https://github.com/jabitxu55/Her/releases/latest/download/Her.exe)**.
 2. En el apartado **Assets**, pulsa sobre el archivo **`Her.exe`** (o `Her.zip`) para descargarlo.
 
 | Archivo | Enlace directo |
 |---|---|
-| Her (Windows) | [Descargar última versión](https://github.com/TU_USUARIO/TU_REPOSITORIO/releases/latest/download/Her.exe) |
+| Her (Windows) | [Descargar última versión](https://github.com/jabitxu55/Her/releases/latest/download/Her.exe) |
 
 > **Requisitos:** Windows 10 u 11. No hace falta instalar Python. Para usar la IA necesitas conexión a internet (salvo el modo local de OpenCode).
 
