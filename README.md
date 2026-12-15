@@ -2,15 +2,42 @@
   <img src="imagenes/00-logo.png" alt="Her" height="60">
 </p>
 
+<p align="center">
+  <img alt="Plataforma" src="https://img.shields.io/badge/plataforma-Windows%2010%2F11-6a9bcc">
+  <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-1.0-d97757">
+  <img alt="Idiomas" src="https://img.shields.io/badge/idiomas-ES%20%C2%B7%20EU%20%C2%B7%20EN-788c5d">
+</p>
+
 # Her · Asistente de escritorio
 
 **Her** es un asistente de escritorio para Windows que reúne en una sola ventana un chat con IA y varias herramientas del día a día: redactar y traducir textos, trabajar con PDF, enviar correos, apuntar eventos en la agenda, descargar vídeo o audio de YouTube y grabar la pantalla.
 
 ![Ventana principal de Her](imagenes/01-ventana-principal.png)
 
+## Inicio rápido
+
+1. **Descarga** `Her.exe` desde [Releases](https://github.com/jabitxu55/Her/releases/latest).
+2. **Ábrelo** con doble clic (si Windows avisa, elige *Más información → Ejecutar de todas formas*).
+3. **Elige un proveedor de IA** arriba a la derecha y pega tu clave en *Menú → Ajustes y claves API*.
+
+¿Prefieres empezar sin configurar nada? Usa **OpenCode (local)**, que funciona gratis y sin clave.
+
+## Qué puedes hacer
+
+- **Chat con IA** sobre tus archivos, con varios proveedores (OpenCode local, Groq, OpenRouter, Claude o DeepSeek).
+- **Redactar y traducir** textos y correos.
+- **PDF**: convertir a Word, unir, extraer páginas e intercambiar con imágenes.
+- **Correo y agenda** con avisos automáticos.
+- **Crear documentos** en Word, PDF, PNG o JPG.
+- **YouTube**: descargar vídeo (MP4) o solo audio (MP3).
+- **Grabar** la pantalla o una ventana concreta.
+- **Sugerencias al copiar**: analiza al instante lo que copias.
+
 ---
 
 ## Índice
+
+- [Inicio rápido](#inicio-rápido)
 
 1. [Descarga](#1-descarga)
 2. [Instalación](#2-instalación)
@@ -18,6 +45,7 @@
 4. [Guía de uso](#4-guía-de-uso)
 5. [Personalización](#5-personalización)
 6. [Solución de problemas](#6-solución-de-problemas)
+7. [Licencia](#7-licencia)
 
 ---
 
@@ -256,8 +284,14 @@ Es necesario para que funcionen *Correo* y los avisos de *Agenda*. Se configura 
 | Las respuestas ignoran mis instrucciones | Puede haber demasiadas skills activas; desactiva algunas. |
 | La ventana no aparece | Busca el icono de Her en la bandeja del sistema (junto al reloj). |
 
-¿Algo más? Abre una incidencia en [Issues](https://github.com/TU_USUARIO/TU_REPOSITORIO/issues).
+¿Algo más? Abre una incidencia en [Issues](https://github.com/jabitxu55/Her/issues).
 
 ---
 
-<sub>Manual de Her · versión 1.0</sub>
+## 7. Licencia
+
+Her se distribuye para uso personal. Consulta el archivo `LICENSE` del repositorio para conocer los términos exactos. El código de terceros y las marcas mencionadas (Gmail, YouTube, etc.) pertenecen a sus respectivos propietarios.
+
+---
+
+<p align="center"><sub>Manual de Her · versión 1.0 · hecho para Windows</sub></p>
